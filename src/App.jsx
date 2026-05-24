@@ -48,18 +48,18 @@ const PERSONAL_INFO = {
 
 const EDUCATION = [
   {
-    institution: "Universitas Negeri Semarang",
-    degree: "B.Sc. in Development Economics",
-    period: "Aug 2025 - Present",
-    status: "Freshman Student (Active)",
-    details: "Focusing on Macro/Microeconomics, Fiscal & Monetary Policies, Regional Planning, Quantitative Analytics, and Public Policy studies to support national sustainable development goals."
-  },
-  {
     institution: "SMAN 1 Sampit",
     degree: "High School Diploma",
     period: "Jul 2022 - May 2025",
     status: "Alumni",
     details: "Actively led student council activities, served as the varsity basketball captain, and represented SMAN 1 Sampit in regional English parliamentary debate tournaments."
+  },
+  {
+    institution: "Universitas Negeri Semarang",
+    degree: "B.Sc. in Development Economics",
+    period: "Aug 2025 - Present",
+    status: "Freshman Student (Active)",
+    details: "Focusing on Macro/Microeconomics, Fiscal & Monetary Policies, Regional Planning, Quantitative Analytics, and Public Policy studies to support national sustainable development goals."
   }
 ];
 
